@@ -1,0 +1,15 @@
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.AssemblyInfoInputs.cache
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.AssemblyInfo.cs
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.csproj.CoreCompileInputs.cache
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.sourcelink.json
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\bin\Release\net9.0-windows\SerialKeyBridge.exe
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\bin\Release\net9.0-windows\SerialKeyBridge.deps.json
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\bin\Release\net9.0-windows\SerialKeyBridge.runtimeconfig.json
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\bin\Release\net9.0-windows\SerialKeyBridge.dll
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\bin\Release\net9.0-windows\SerialKeyBridge.pdb
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.dll
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\refint\SerialKeyBridge.dll
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.pdb
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\SerialKeyBridge.genruntimeconfig.cache
+D:\GitHub\custom-sdvx-cone\tools\SerialKeyBridge\obj\Release\net9.0-windows\ref\SerialKeyBridge.dll
